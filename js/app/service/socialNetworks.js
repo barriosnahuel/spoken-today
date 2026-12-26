@@ -184,7 +184,7 @@ app.service.socialNetworks.youtube = (function () {
     var findNews = function (keyword, onSuccess) {
 
         //  TODO : Join Google+ and YouTube into Google script.
-        var apiKey = 'AIzaSyCNQ1slAxWLz8pg6MCPXJDVdeozgQBYxz8';
+        var apiKey = 'ROTATED';
 
         var parameters = 'part=snippet&q=' + keyword + '&type=video&order=viewCount&maxResults=6';
 
