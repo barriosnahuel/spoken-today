@@ -33,7 +33,7 @@ app.service.socialNetworks.twitter = (function () {
 
     var cb = new Codebird();
     cb.setConsumerKey('oy1KRFv0w7vnJgYV9MnzQ', 'p5DOWK5W8PfPSGEjufFR0MI2U2896aDM5mbiYFGLQ');
-    cb.setToken('167430903-rPvxBdNZ83PMnT12Mbx5yr667U0G70NeHMTMkJeH', '9rwdRtYWJFlELnougEa6hla25Xxik8miURGNCkR4nw');
+    cb.setToken('ROTATED', 'ROTATED');
 
     /**
      * https://dev.twitter.com/docs/api/1/get/search
