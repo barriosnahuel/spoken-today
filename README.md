@@ -1,4 +1,5 @@
-# Spoken Today
+# @Deprecated: Spoken Today
+
 
 *The things that are spoken today, from all points of view, and in one place.*
 
